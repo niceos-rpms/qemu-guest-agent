@@ -1,0 +1,44 @@
+[Unit]
+Description=QEMU Guest Agent
+Documentation=man:qemu-ga(8)
+
+# В облаке/VM может не быть virtio-serial порта агента.
+# Тогда сервис должен быть SKIPPED (Condition) вместо FAILED (dependency).
+ConditionPathExists=/dev/virtio-ports/org.qemu.guest_agent.0
+
+# Девайс создаёт udev — пусть он точно успеет.
+After=systemd-udevd.service
+Wants=systemd-udevd.service
+
+IgnoreOnIsolate=true
+
+[Service]
+Type=simple
+UMask=0077
+
+# Файл может отсутствовать — это нормально.
+EnvironmentFile=-/etc/sysconfig/qemu-ga
+
+# Запуск агента:
+# -F добавляем только если FSFREEZE_HOOK_PATHNAME определён,
+# иначе qemu-ga может получить "-F" без аргумента.
+ExecStart=/bin/sh -ec '\
+  extra=""; \
+  if [ -n "${FSFREEZE_HOOK_PATHNAME:-}" ]; then \
+    extra="-F ${FSFREEZE_HOOK_PATHNAME}"; \
+  fi; \
+  exec /usr/bin/qemu-ga \
+    --method=virtio-serial \
+    --path=/dev/virtio-ports/org.qemu.guest_agent.0 \
+    $extra \
+    ${QEMU_GA_ARGS:-} \
+'
+
+Restart=on-failure
+RestartSec=2s
+
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

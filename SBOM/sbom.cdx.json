@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.qemu.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "qemu-guest-agent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "qemu-guest-agent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "10.1.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6bc08acf004b13ac41a69af4ca49703399a077b8a15ad01de69183c00b3965b3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "01f9aadf7cd31076fb763d5bf647fe59687e8ee4bbeb78c350aadf7caa4c7ab0"
+        }
+      ],
+      "purl": "pkg:rpm/qemu-guest-agent@10.1.0-1",
+      "type": "library",
+      "version": "10.1.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0517349b50ca73ebec2fa85b06050d5c463ca65c738833bd8fc1f15f180be51"
+        }
+      ],
+      "name": "qemu-10.1.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.qemu.org/qemu-10.1.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qemu-10.1.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4a505a6645df1c65c27b1b6c581f4c7c024a15abc46e17e39e94ce14ec6fe075"
+        }
+      ],
+      "name": "qemu-guest-agent.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "10"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "qemu-guest-agent.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qemu-guest-agent.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c25178c4315fddc557245f023464c6cd8d7325c9ec8f79db292db20d082a4c7a"
+        }
+      ],
+      "name": "99-qemu-guest-agent.rules",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "11"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "99-qemu-guest-agent.rules"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "99-qemu-guest-agent.rules"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "33221883efc005dafbccda7c4ed89cae11b946d5e7f96ea6f5bdc18d086714df"
+        }
+      ],
+      "name": "qemu-ga.sysconfig",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "17"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "qemu-ga.sysconfig"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "qemu-ga.sysconfig"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.qemu.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "qemu-guest-agent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "qemu-guest-agent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "10.1.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6bc08acf004b13ac41a69af4ca49703399a077b8a15ad01de69183c00b3965b3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "01f9aadf7cd31076fb763d5bf647fe59687e8ee4bbeb78c350aadf7caa4c7ab0"
+        }
+      ],
+      "purl": "pkg:rpm/qemu-guest-agent@10.1.0-1",
+      "type": "library",
+      "version": "10.1.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

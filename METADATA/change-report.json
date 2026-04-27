@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "qemu-guest-agent",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "10.1.0-1",
+        "old": "10.1.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "qemu-guest-agent",
+        "old": "qemu-guest-agent"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "10.1.0",
+        "old": "10.1.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "99-qemu-guest-agent.rules",
+        "qemu-10.1.0.tar.xz",
+        "qemu-ga.sysconfig",
+        "qemu-guest-agent.service"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "6bc08acf004b13ac41a69af4ca49703399a077b8a15ad01de69183c00b3965b3",
+      "exists_in_core": true,
+      "new_sha256": "6bc08acf004b13ac41a69af4ca49703399a077b8a15ad01de69183c00b3965b3",
+      "old_lock_sha256": "6bc08acf004b13ac41a69af4ca49703399a077b8a15ad01de69183c00b3965b3"
+    },
+    "spec_file": "qemu-guest-agent.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "qemu-guest-agent",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,137 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:qemu-guest-agent:qemu-guest-agent:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "glib2-devel",
+      "libcap-ng-devel",
+      "make",
+      "ninja-build",
+      "pam-devel",
+      "python3-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/qemu-guest-agent@10.1.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "01f9aadf7cd31076fb763d5bf647fe59687e8ee4bbeb78c350aadf7caa4c7ab0",
+  "metadata_format": 2,
+  "package_dir": "qemu-guest-agent",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/qemu-guest-agent.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "qemu-10.1.0.tar.xz",
+        "gost12": "31e0aaea6b72cc4fae870074e08c36f53321d21d9b11b1e28e107dc1cf0efcc8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "qemu-10.1.0.tar.xz",
+        "remote_url": "https://download.qemu.org/qemu-10.1.0.tar.xz",
+        "sha256": "e0517349b50ca73ebec2fa85b06050d5c463ca65c738833bd8fc1f15f180be51",
+        "size": 141999456,
+        "token": "https://download.qemu.org/qemu-10.1.0.tar.xz",
+        "wanted": "qemu-10.1.0.tar.xz"
+      },
+      {
+        "dst_name": "qemu-guest-agent.service",
+        "gost12": "9e4c727188f818ba35069b6d5d9a913d32ea3217b18c054661614bcd05d26750",
+        "index": 10,
+        "kind": "Source",
+        "pool_path": "qemu-guest-agent.service",
+        "remote_url": null,
+        "sha256": "4a505a6645df1c65c27b1b6c581f4c7c024a15abc46e17e39e94ce14ec6fe075",
+        "size": 1234,
+        "token": "qemu-guest-agent.service",
+        "wanted": "qemu-guest-agent.service"
+      },
+      {
+        "dst_name": "99-qemu-guest-agent.rules",
+        "gost12": "82554e5a4dd198894c026ef7a62a0a55aa700decd747551848b80248f3bfa6ac",
+        "index": 11,
+        "kind": "Source",
+        "pool_path": "99-qemu-guest-agent.rules",
+        "remote_url": null,
+        "sha256": "c25178c4315fddc557245f023464c6cd8d7325c9ec8f79db292db20d082a4c7a",
+        "size": 131,
+        "token": "99-qemu-guest-agent.rules",
+        "wanted": "99-qemu-guest-agent.rules"
+      },
+      {
+        "dst_name": "qemu-ga.sysconfig",
+        "gost12": "c9748bf48a3876b3e269c58420070134fef8eed2a1a9685f4804155ed6cdd2d9",
+        "index": 17,
+        "kind": "Source",
+        "pool_path": "qemu-ga.sysconfig",
+        "remote_url": null,
+        "sha256": "33221883efc005dafbccda7c4ed89cae11b946d5e7f96ea6f5bdc18d086714df",
+        "size": 918,
+        "token": "qemu-ga.sysconfig",
+        "wanted": "qemu-ga.sysconfig"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 4,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "10.1.0-1",
+    "gost12": "ab48b70c5c27f65b7c56ba43745e7126671447930a69c51d7e3e0e0911b2921c",
+    "license": "GPL-2.0-only",
+    "name_tag": "qemu-guest-agent",
+    "preprocessed_sha256": "faf7baa33027b72d4387a59840711646d1559950b84412496cbf9fc3705fa438",
+    "release": "1",
+    "sha256": "6bc08acf004b13ac41a69af4ca49703399a077b8a15ad01de69183c00b3965b3",
+    "summary": "QEMU guest operating system agent (qemu-guest-agent)",
+    "url": "https://www.qemu.org",
+    "version": "10.1.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.qemu.org",
+      "www.qemu.org"
+    ]
+  }
+}
